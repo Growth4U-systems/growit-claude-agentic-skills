@@ -9,6 +9,10 @@ Las skills del curso **Claude Agentic** (Growit School), listas para descargar e
 | [minuta-reunion](skills/minuta-reunion/SKILL.md) | Hace la minuta de una reunión: un informe corto con decisiones y tareas, y un correo para los asistentes, en borrador. | M6 · 6.4 | [minuta-reunion.zip](https://github.com/Growth4U-systems/growit-claude-agentic-skills/raw/main/zips/minuta-reunion.zip) |
 | [qa-bot](skills/qa-bot/SKILL.md) | Revisa una entrega antes de que te llegue: un subagente comprueba cada dato y le pone una nota de 0 a 10. | M7 · 7.1 | [qa-bot.zip](https://github.com/Growth4U-systems/growit-claude-agentic-skills/raw/main/zips/qa-bot.zip) |
 
+## Y para tu CLAUDE.md
+
+[Cómo trabajamos](como-trabajamos.md): cinco reglas cortas para que Claude te pregunte antes, te proponga el prompt, pase el qa-bot y te diga qué ha comprobado. Lección M8 · 8.5.
+
 ## Cómo se instala
 
 1. Descarga el zip de la skill. Se queda en tu carpeta de Descargas.
