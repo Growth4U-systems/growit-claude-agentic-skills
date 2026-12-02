@@ -23,8 +23,8 @@ Reglas:
 - Lo que entregues, guárdalo en entregas/ con la fecha delante.
 
 Mis reuniones:
-- Las notas están en [Drive, carpeta Google Meet / Granola / Notion].
-- Cuando hable de una reunión, búscala ahí antes de contestar.
+- Cuando hable de una reunión, búscala primero en reuniones/.
+- Si no está, búscala en [Drive, carpeta Google Meet / Granola / Notion] y guárdala en reuniones/.
 ```
 
 Necesitas tener hechos `ficha-negocio.md` y `estilo.md` (Módulo 4) y la skill [qa-bot](skills/qa-bot/SKILL.md) instalada en tu carpeta (Módulo 7).
