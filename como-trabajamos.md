@@ -1,10 +1,10 @@
 # Cómo trabajamos: cinco reglas para tu CLAUDE.md
 
-Cópialas en tu CLAUDE.md, o pídele a Claude que las añada:
-
-> Añade a mi CLAUDE.md una sección «Cómo trabajamos» con estas cinco reglas. Escríbelas cortas. Si alguna se parece a una que ya tengo, déjala con la redacción nueva. Antes de guardar, enséñame cómo queda.
+Copia este prompt entero y pégaselo a Claude. Ya lleva las cinco reglas dentro: te enseña cómo queda tu CLAUDE.md y lo guarda con tu sí.
 
 ```
+Añade a mi CLAUDE.md esta sección. Si alguna regla se parece a una que ya tengo, déjala con esta redacción. Antes de guardar, enséñame cómo queda.
+
 Cómo trabajamos:
 - Si te falta algo, pregúntame antes de empezar, con opciones para elegir.
 - Si el encargo es grande o confuso, escríbeme antes el prompt y espera mi sí.
