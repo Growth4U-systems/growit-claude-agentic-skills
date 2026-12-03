@@ -1,0 +1,7 @@
+# Lo que nunca sube al brain
+.env
+*.key
+privado/
+.claude/settings.local.json
+.DS_Store
+CLAUDE.local.md

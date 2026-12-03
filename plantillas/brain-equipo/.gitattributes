@@ -1,0 +1,6 @@
+# Los scripts de los hooks, siempre con saltos de línea de Mac y Linux (también en Windows).
+*.sh text eol=lf
+
+# Listas a las que todos añaden líneas: si dos añaden a la vez, se quedan las dos.
+decisiones.md merge=union
+aprendizajes.md merge=union
