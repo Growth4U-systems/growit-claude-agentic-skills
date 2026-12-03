@@ -15,7 +15,7 @@ Las skills del curso **Claude Agentic** (Growit School), listas para descargar e
 
 ## Para tu equipo
 
-[El brain de tu equipo](plantillas/brain-equipo/README.md): convierte tu repositorio del proyecto en el de todo el equipo. Dos hooks que traen lo último al empezar y suben los cambios al acabar, un archivo de decisiones, otro de aprendizajes y un resumen de cada sesión. Lección M9 · 9.3. Descarga: [brain-equipo.zip](https://github.com/Growth4U-systems/growit-claude-agentic-skills/raw/main/zips/brain-equipo.zip). No se instala en `.claude/skills`: se monta con el prompt de su README.
+[El brain de tu equipo](plantillas/brain-equipo/README.md): convierte tu repositorio del proyecto en el de todo el equipo. Dos hooks que traen lo último al empezar y suben los cambios al acabar, en tu ordenador y en la nube; un onboarding que pregunta a cada uno quién es la primera vez; un archivo de decisiones, otro de aprendizajes y un resumen de cada sesión. Lección M9 · 9.3. Descarga: [brain-equipo.zip](https://github.com/Growth4U-systems/growit-claude-agentic-skills/raw/main/zips/brain-equipo.zip). No se instala en `.claude/skills`: se monta con el prompt de su README.
 
 ## Cómo se instala
 

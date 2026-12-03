@@ -1,10 +1,9 @@
 #!/usr/bin/env bash
 # AL ACABAR CADA RESPUESTA: si hay cambios, los guarda y los sube.
-# Si no hay cambios, no hace nada.
+# Si no hay cambios, no hace nada. Funciona igual en tu ordenador y en la nube.
 
 entrada=$(cat)                                     # Lo que manda Claude Code al hook.
 cd "${CLAUDE_PROJECT_DIR:-.}" || exit 0
-[ "$CLAUDE_CODE_REMOTE" = "true" ] && exit 0      # En la nube, el cambio va por rama y PR (Bonus 8).
 git rev-parse --git-dir >/dev/null 2>&1 || exit 0
 export GIT_TERMINAL_PROMPT=0                       # Nunca se queda esperando una contraseña.
 export GIT_SSH_COMMAND="ssh -o BatchMode=yes"
@@ -18,6 +17,15 @@ avisa() {
   printf '{"systemMessage": "%s"}\n' "$(json "$1")"
   exit 0
 }
+
+# En la nube el brain trabaja en la rama principal, como en tu ordenador.
+# Si la sesión se ha ido a otra rama, no sube nada a escondidas: avisa.
+if [ "$CLAUDE_CODE_REMOTE" = "true" ]; then
+  principal=$(git symbolic-ref --short refs/remotes/origin/HEAD 2>/dev/null | sed 's#^origin/##')
+  [ -n "$principal" ] || principal=main
+  rama=$(git branch --show-current)
+  [ "$rama" != "$principal" ] && avisa "Brain: estás en la rama $rama, no en $principal, y no he subido nada. Pídele a Claude que pase los cambios a $principal."
+fi
 
 # Si ya le pedimos a Claude que resolviera un conflicto, no se lo volvemos a pedir.
 ya_avisado=false
