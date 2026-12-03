@@ -63,6 +63,14 @@ Convierte este repositorio en el brain de mi equipo con la plantilla brain-equip
 ```
 
    Te pedirá permiso para escribir en `.claude/`, donde van los hooks: Claude Code lo protege. Dile que sí.
+
+   **Si trabajas en la nube** (claude.ai/code), no tienes carpeta de Descargas. Cambia la primera línea del prompt por esta:
+
+   ```
+   Convierte este repositorio en el brain de mi equipo con la plantilla de https://github.com/Growth4U-systems/growit-claude-agentic-skills/tree/main/plantillas/brain-equipo
+   ```
+
+   Y al acabar, pídele: «Pon configuracion-nube.sh en el script de configuración de mi entorno, con mi nombre.» Te pide que lo apruebes.
 3. En GitHub, invita a tus compañeros al repositorio.
 4. Cada compañero se lo baja (clona) en su ordenador y abre Claude Code **en esa carpeta**. Los hooks solo funcionan si la sesión se abre ahí. En su primera sesión, Claude le hace el onboarding y escribe su ficha en `equipo/`.
 5. Si alguien trabaja en la nube (claude.ai/code), ver abajo.
