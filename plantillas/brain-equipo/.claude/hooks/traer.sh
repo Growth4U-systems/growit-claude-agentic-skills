@@ -60,7 +60,7 @@ elif [ -n "$(git log --no-merges --format='%an' "$antes..$despues" 2>/dev/null |
   echo "Brain al día. Novedades del equipo desde tu última sesión:"
   g log --no-merges --format='%an: %s' "$antes..$despues" | grep -vF "${yo:-(sin nombre)}: " | head -20 | sed 's/^/- /'
   echo "Lo que han añadido o cambiado (primeras líneas):"
-  g diff --no-color -U0 "$antes" "$despues" -- '*.md' ':(exclude)sesiones/**' \
+  g diff --no-color -U0 "$antes" "$despues" -- '*.md' ':(exclude)sesiones/**' ':(exclude).claude/**' \
     | grep -E '^\+[^+]' | cut -c2- | head -15 | sed 's/^/  /'
   sesiones=$(g diff --name-only --diff-filter=A "$antes" "$despues" -- 'sesiones/*.md' | head -5)
   if [ -n "$sesiones" ]; then
